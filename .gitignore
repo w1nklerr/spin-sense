@@ -1,0 +1,5 @@
+node_modules/
+dist/
+results/*.jsonl
+skills/spin-sense/app/results/*.jsonl
+.DS_Store

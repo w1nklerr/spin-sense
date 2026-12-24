@@ -1,0 +1,38 @@
+@import '@fontsource/space-grotesk/500.css';
+@import '@fontsource/space-grotesk/700.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/700.css';
+:root { --bg: #000; --ink: #F2F2EE; --dim: #8B8B8B; --panel: #0B0B0D; --line: #1E1E22; --pink: #FF3EA5; --pink-deep: #C2187A; --ok: #3DDC97; }
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+body { display: flex; align-items: center; justify-content: center; }
+#stage { position: relative; width: 1920px; height: 1080px; flex: none; transform-origin: 50% 50%; background: #000; color: var(--ink); font-family: 'Space Grotesk', sans-serif; user-select: none; }
+#gl { position: absolute; left: 0; top: 0; width: 960px; height: 1080px; }
+.tag { position: absolute; left: 36px; top: 36px; display: flex; align-items: center; gap: 12px; padding: 10px 18px 10px 14px; border-radius: 12px;
+  background: rgba(0, 0, 0, 0.82); border: 1px solid #2A2A30; font: 500 26px/1 'Space Grotesk', sans-serif; }
+.tag i { width: 12px; height: 12px; border-radius: 50%; background: var(--pink); }
+.split { position: absolute; left: 959px; top: 0; width: 2px; height: 1080px; background: var(--pink-deep); }
+.panel { position: absolute; left: 961px; top: 0; width: 959px; height: 1080px; overflow: hidden; background-color: #000;
+  background-image: linear-gradient(rgba(255,62,165,.2) 1px, transparent 1px), linear-gradient(90deg, rgba(255,62,165,.2) 1px, transparent 1px),
+    linear-gradient(rgba(255,62,165,.09) 1px, transparent 1px), linear-gradient(90deg, rgba(255,62,165,.09) 1px, transparent 1px);
+  background-size: 150px 150px, 150px 150px, 30px 30px, 30px 30px; }
+.hd { position: absolute; left: 56px; top: 44px; display: flex; align-items: center; gap: 16px; }
+.hd b { font: 700 46px/1 'Space Grotesk', sans-serif; }
+.modes { position: absolute; right: 56px; top: 46px; display: flex; gap: 8px; }
+.modes button, .keys kbd { font: 700 20px/1 'JetBrains Mono', monospace; color: var(--ink); background: var(--panel); border: 1px solid #2A2A30; border-radius: 10px; padding: 11px 14px; cursor: pointer; }
+.modes button.on { background: var(--pink); border-color: var(--pink); color: #000; }
+.dial { position: absolute; left: 0; top: 0; }
+.dial text { font: 700 21px 'Space Grotesk', sans-serif; fill: #F2F2EE; pointer-events: none; }
+.dial .hit { cursor: crosshair; }
+.card { position: absolute; left: 56px; width: 847px; top: 742px; height: 150px; border-radius: 20px; background: var(--panel); border: 1px solid var(--line); box-sizing: border-box; }
+.num { position: absolute; left: 20px; top: 19px; width: 110px; height: 110px; border-radius: 14px; display: flex; align-items: center; justify-content: center;
+  font: 700 60px/1 'Space Grotesk', sans-serif; background: #1A1A1E; font-variant-numeric: tabular-nums; }
+.ttl { position: absolute; left: 156px; top: 28px; font: 700 42px/1.1 'Space Grotesk', sans-serif; white-space: nowrap; }
+.sub { position: absolute; left: 156px; top: 88px; font: 700 26px/1.2 'JetBrains Mono', monospace; color: var(--pink); white-space: nowrap; }
+.tiles { position: absolute; left: 56px; top: 912px; width: 847px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+.tile { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px 12px; }
+.tile s { display: block; text-decoration: none; font: 500 17px/1 'Space Grotesk', sans-serif; color: var(--dim); white-space: nowrap; }
+.tile b { display: block; margin-top: 10px; font: 700 34px/1 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+.tile.me b { color: var(--pink); }
+.keys { position: absolute; left: 56px; top: 1018px; font: 400 18px/1 'JetBrains Mono', monospace; color: var(--dim); white-space: nowrap; }
+.keys kbd { font-size: 15px; padding: 3px 7px; border-radius: 6px; margin-right: 4px; }
+.note { position: absolute; left: 56px; top: 1050px; font: 400 16px/1 'JetBrains Mono', monospace; color: #5E5E64; white-space: nowrap; }
